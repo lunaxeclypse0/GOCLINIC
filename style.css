@@ -194,11 +194,6 @@ nav ul li.dropdown .dropdown-content li a:hover::before {
     opacity: 1;
 }
 
-@keyframes fadeInDown {
-    from { opacity: 0; transform: translateY(-10px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
 
 /* ============================================
    FIX: TABLET LANDSCAPE (1025px - 1200px)
@@ -453,54 +448,20 @@ nav ul::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-r
 
 /* Main container holding both the slider and the descriptions */
 /* Description container */
-.description-container {
-    text-align: center;
-    max-width: 600px; 
-}
 
 /* Responsive Styles */
 @media (max-width: 1024px) {
-    .main-container {
-        grid-template-columns: 1fr; 
-        height: auto; 
-        gap: 10px; 
-    }
 
     .description-container h1 {
         font-size: 36px; 
         margin-bottom: 20px;
     }
-
-    .description-container h2 {
-        font-size: 24px; 
-        margin-bottom: 15px;
-    }
-
-    .description-container p {
-        font-size: 18px; 
-        margin-bottom: 20px;
-    }
 }
 
 @media (max-width: 768px) {
-    .main-container {
-        grid-template-columns: 1fr; 
-        height: auto; 
-        gap: 5px; 
-    }
 
     .description-container h1 {
         font-size: 28px; 
-        margin-bottom: 15px;
-    }
-
-    .description-container h2 {
-        font-size: 20px; 
-        margin-bottom: 10px;
-    }
-
-    .description-container p {
-        font-size: 16px; 
         margin-bottom: 15px;
     }
 }
@@ -508,16 +469,6 @@ nav ul::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-r
 @media (max-width: 480px) {
     .description-container h1 {
         font-size: 24px; 
-        margin-bottom: 10px;
-    }
-
-    .description-container h2 {
-        font-size: 18px; 
-        margin-bottom: 5px;
-    }
-
-    .description-container p {
-        font-size: 14px; 
         margin-bottom: 10px;
     }
 }
@@ -1160,10 +1111,6 @@ header, nav {
     z-index: 1000; 
 }
 
-.hidden {
-    display: none;
-}
-
 .search-container {
     display: flex;
     align-items: center;
@@ -1587,11 +1534,6 @@ header, nav {
     animation: fadeIn 0.3s ease;
 }
 
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
 .modal-overlay {
     position: absolute;
     top: 0;
@@ -1624,30 +1566,6 @@ header, nav {
         transform: translateY(0);
         opacity: 1;
     }
-}
-
-.modal-close {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    width: 45px;
-    height: 45px;
-    background: rgba(0, 0, 0, 0.8);
-    border: none;
-    border-radius: 50%;
-    color: white;
-    font-size: 1.3rem;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 100;
-    transition: all 0.3s ease;
-}
-
-.modal-close:hover {
-    background: #007bff;
-    transform: rotate(90deg);
 }
 
 /* Split Layout */
@@ -1922,22 +1840,7 @@ header, nav {
 }
 
 .link-card {
-    background: #fff;
-    padding: 40px 30px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    border: 2px solid transparent;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     transition: all 0.3s ease;
-}
-
-.link-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(0, 123, 255, 0.2);
-    border-color: #007bff;
 }
 
 .link-icon {
@@ -1967,44 +1870,6 @@ header, nav {
     color: #003366;
     margin-bottom: 15px;
     font-weight: 700;
-}
-
-.link-card p {
-    font-size: 1rem;
-    color: #666;
-    line-height: 1.6;
-    margin-bottom: 25px;
-    flex-grow: 1;
-}
-
-.link-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 30px;
-    background: linear-gradient(90deg, #007bff, #0056b3);
-    color: #fff;
-    text-decoration: none;
-    border-radius: 50px;
-    font-weight: 600;
-    transition: all 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
-    margin-top: auto;
-}
-
-.link-btn:hover {
-    background: linear-gradient(90deg, #0056b3, #003d82);
-    transform: translateX(5px);
-    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
-}
-
-.link-btn i {
-    font-size: 0.9rem;
-    transition: transform 0.3s ease;
-}
-
-.link-btn:hover i {
-    transform: translateX(5px);
 }
 
 /* ---- Middle Search Card ---- */
@@ -2613,16 +2478,12 @@ header, nav {
 @media (max-width: 1024px) {
   .gallery-grid-111 {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns */
-    grid-template-rows: repeat(2, 1fr); /* 2 rows */
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */ /* 2 rows */
     gap: 10px;
-    height: auto;
     min-height: auto; /* let content decide */
   }
   
-  .gallery-grid-111 .gallery-item { 
-    height: auto;
-    aspect-ratio: 4 / 3; /* square-ish, balanced view */
+  .gallery-grid-111 .gallery-item { /* square-ish, balanced view */
     width: 100%;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -2646,10 +2507,6 @@ header, nav {
     grid-template-rows: repeat(2, 1fr);
     gap: 8px;
   }
-  
-  .gallery-grid-111 .gallery-item { 
-    aspect-ratio: 4 / 3;
-  }
 }
 
 @media (max-width: 480px) {
@@ -2658,10 +2515,6 @@ header, nav {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     gap: 8px;
-  }
-  
-  .gallery-grid-111 .gallery-item { 
-    aspect-ratio: 3 / 2;
   }
   
   .gallery-grid-111 .gallery-item:nth-child(4) {
@@ -2860,30 +2713,7 @@ header, nav {
 
 @media (max-width: 768px) {
   .lightbox-close-premium {
-    top: 15px;
-    right: 15px;
-    width: 45px;
-    height: 45px;
     font-size: 1.2rem;
-  }
-  
-  .lightbox-nav-premium {
-    width: 45px;
-    height: 45px;
-    font-size: 1rem;
-  }
-  
-  .lightbox-nav-premium.prev {
-    left: 15px;
-  }
-  
-  .lightbox-nav-premium.next {
-    right: 15px;
-  }
-  
-  .thumb-item-premium {
-    width: 70px;
-    height: 55px;
   }
 }
 
@@ -3105,7 +2935,6 @@ header, nav {
 
 /* HMO Partners Section */
 .hmo-partners-section {
-    padding: 80px 20px;
     background: #ffffff;
     overflow: hidden;
     position: relative;
@@ -4169,17 +3998,6 @@ header, nav {
 }
 
 /* Section Header */
-.section-header {
-    text-align: center;
-    margin-bottom: 50px;
-}
-
-.section-header h2 {
-    font-size: 2.5rem;
-    color: #003366;
-    font-weight: 700;
-    margin: 0;
-}
 
 /* Main Content - No background box */
 .mv-content {
@@ -4218,10 +4036,6 @@ header, nav {
         margin-bottom: 40px;
     }
     
-    .section-header h2 {
-        font-size: 2rem;
-    }
-    
     .hero-subtitle {
         font-size: 1rem;
     }
@@ -4234,10 +4048,6 @@ header, nav {
     
     .section-header {
         margin-bottom: 30px;
-    }
-    
-    .section-header h2 {
-        font-size: 1.6rem;
     }
     
     .hero-subtitle {

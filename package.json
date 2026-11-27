@@ -1,5 +1,13 @@
 {
-  "dependencies": {
+  "name": "goclinic",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "html-minifier-terser": "^7.2.0",
+    "postcss": "^8.5.33",
     "javascript-obfuscator": "^5.3.0"
   }
 }

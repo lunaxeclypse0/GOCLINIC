@@ -1,0 +1,5 @@
+node_modules/
+dist/
+_old_style.css
+_cssdiff.html
+.claude/

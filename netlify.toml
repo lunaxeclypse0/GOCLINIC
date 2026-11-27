@@ -1,0 +1,7 @@
+# Netlify builds the protected copy and publishes only dist/
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
